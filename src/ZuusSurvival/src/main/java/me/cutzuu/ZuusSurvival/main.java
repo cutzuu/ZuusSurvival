@@ -133,7 +133,7 @@ public final class main extends JavaPlugin implements Listener
 
                                 }
                                 Global.isNight = true;
-                                Component message = Component.text("§eIt's either night or thundering, good luck...");
+                                Component message = Component.text("§eIts getting a little dark, good luck...");
                                 getServer().broadcast(message);
                             }
                         }
@@ -186,7 +186,7 @@ public final class main extends JavaPlugin implements Listener
                                     }, 10L);
                                 }
 
-                                Component message = Component.text("§eIt's either morning or the thunder has cleared...");
+                                Component message = Component.text("§eThe sun is beginning to creep out...");
                                 getServer().broadcast(message);
                                 Global.isNight = false;
                             }
