@@ -1,13 +1,14 @@
 # ZuusSurival
-Minecraft plugin that makes survival more challenging and rich.
+> Minecraft plugin that makes survival more challenging and rich.
+> 
+> **This plugin is a WIP so some features may be removed at any time or face major redesign.**
 
-The goal of ZuusSurvival is making players afraid again and navigate the game in ways they otherwise wouldn't in a vanilla playthrough.
+The goal is making players afraid again and navigate the game in ways they normally wouldn't.
 
-*This plugin is a WIP so some features may be removed at any time or face major redesign.*
 
 ## Support
-- The plugin is currently being developed on 26.2.
-- Backporting may happen later if there is enough demand.
+- Version 26.2 and beyond.
+- Backporting may happen later if there's enough demand.
 - Its built on Paper API and there are no plans for modded server support.
 
 ## Design Philosophy
