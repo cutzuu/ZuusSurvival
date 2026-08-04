@@ -302,7 +302,7 @@ public final class main extends JavaPlugin implements Listener
         if (e.getTarget() == null) return;
         Entity entity = e.getEntity();
         //feature - d1
-        if (entity instanceof Monster monster) monster.addPotionEffect(new PotionEffect(PotionEffectType.SPEED, 600, 1), false);
+        if (entity instanceof Monster monster) monster.addPotionEffect(new PotionEffect(PotionEffectType.SPEED, 600, 1));
 
         //feature - d3
         if (entity.getType() == EntityType.ENDERMAN)
