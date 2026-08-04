@@ -5,6 +5,7 @@ import me.cutzuu.ZuusSurvival.listeners.*;
 import net.kyori.adventure.text.Component;
 import org.bukkit.*;
 import org.bukkit.block.Block;
+import org.bukkit.block.BlockType;
 import org.bukkit.entity.*;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
@@ -56,13 +57,10 @@ public final class main extends JavaPlugin implements Listener
                     {
                         // STORM CHECK
                         //feature - c2
-                        if (world.hasStorm())
+                        if (!world.isClearWeather())
                         {
                             for(Player p : Bukkit.getOnlinePlayers())
                             {
-                                if (p.getGameMode() == GameMode.CREATIVE || p.getGameMode() == GameMode.SPECTATOR) continue;
-                                if (p.isDead()) continue;
-
                                 List<PotionEffect> effects = List.of(new PotionEffect(PotionEffectType.WEAKNESS, 100, 1));
                                 p.addPotionEffects(effects);
 
@@ -91,10 +89,51 @@ public final class main extends JavaPlugin implements Listener
                             {
                                 for(Player p : Bukkit.getOnlinePlayers())
                                 {
-                                    p.playSound(p.getLocation(), Sound.BLOCK_END_PORTAL_SPAWN, 1.0F, 1.0F);
+                                    p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 2.0F);
+
+                                    Bukkit.getScheduler().runTaskLater(main.this, () -> {
+                                        p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 1.7F);
+                                    }, 1L);
+
+                                    Bukkit.getScheduler().runTaskLater(main.this, () -> {
+                                        p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 1.3F);
+                                    }, 2L);
+
+                                    Bukkit.getScheduler().runTaskLater(main.this, () -> {
+                                        p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 1.0F);
+                                    }, 4L);
+
+                                    Bukkit.getScheduler().runTaskLater(main.this, () -> {
+                                        p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 0.9F);
+                                    }, 6L);
+
+                                    Bukkit.getScheduler().runTaskLater(main.this, () -> {
+                                        p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 0.8F);
+                                    }, 9L);
+
+                                    Bukkit.getScheduler().runTaskLater(main.this, () -> {
+                                        p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 0.7F);
+                                    }, 13L);
+
+                                    Bukkit.getScheduler().runTaskLater(main.this, () -> {
+                                        p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 0.6F);
+                                    }, 17L);
+
+                                    Bukkit.getScheduler().runTaskLater(main.this, () -> {
+                                        p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 0.5F);
+                                    }, 22L);
+
+                                    Bukkit.getScheduler().runTaskLater(main.this, () -> {
+                                        p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 0.4F);
+                                    }, 30L);
+
+                                    Bukkit.getScheduler().runTaskLater(main.this, () -> {
+                                        p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 0.3F);
+                                    }, 40L);
+
                                 }
                                 Global.isNight = true;
-                                Component message = Component.text("§eGoodnight and good luck...");
+                                Component message = Component.text("§eIt's either night or thundering, good luck...");
                                 getServer().broadcast(message);
                             }
                         }
@@ -102,7 +141,52 @@ public final class main extends JavaPlugin implements Listener
                         {
                             if (Global.isNight)
                             {
-                                Component message = Component.text("§eMorning has arrived...");
+                                for(Player p : Bukkit.getOnlinePlayers())
+                                {
+                                    p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 0.3F);
+
+                                    Bukkit.getScheduler().runTaskLater(main.this, () -> {
+                                        p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 0.4F);
+                                    }, 1L);
+
+                                    Bukkit.getScheduler().runTaskLater(main.this, () -> {
+                                        p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 0.5F);
+                                    }, 2L);
+
+                                    Bukkit.getScheduler().runTaskLater(main.this, () -> {
+                                        p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 0.6F);
+                                    }, 3L);
+
+                                    Bukkit.getScheduler().runTaskLater(main.this, () -> {
+                                        p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 0.7F);
+                                    }, 4L);
+
+                                    Bukkit.getScheduler().runTaskLater(main.this, () -> {
+                                        p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 0.8F);
+                                    }, 5L);
+
+                                    Bukkit.getScheduler().runTaskLater(main.this, () -> {
+                                        p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 0.9F);
+                                    }, 6L);
+
+                                    Bukkit.getScheduler().runTaskLater(main.this, () -> {
+                                        p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 1.0F);
+                                    }, 7L);
+
+                                    Bukkit.getScheduler().runTaskLater(main.this, () -> {
+                                        p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 1.3F);
+                                    }, 8L);
+
+                                    Bukkit.getScheduler().runTaskLater(main.this, () -> {
+                                        p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 1.7F);
+                                    }, 9L);
+
+                                    Bukkit.getScheduler().runTaskLater(main.this, () -> {
+                                        p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.5F, 2.0F);
+                                    }, 10L);
+                                }
+
+                                Component message = Component.text("§eIt's either morning or the thunder has cleared...");
                                 getServer().broadcast(message);
                                 Global.isNight = false;
                             }
@@ -114,8 +198,6 @@ public final class main extends JavaPlugin implements Listener
                         {
                             if (p.getGameMode() == GameMode.CREATIVE || p.getGameMode() == GameMode.SPECTATOR) continue;
                             if (p.isDead()) return;
-
-                            p.setSaturation(0);
 
                             //feature - b3
                             if (p.getHealth() <= 10)
@@ -402,10 +484,20 @@ public final class main extends JavaPlugin implements Listener
     @EventHandler
     public void lightningBoom (LightningStrikeEvent e)
     {
+        // Knocking the height down 1, gets you the block struck.
+        // If not lightning rod then keep it normal explosion isn't snuffed.
         Location location = e.getLightning().getLocation();
-        World world = e.getWorld();
+        double y1 = location.getY()-1;
+        location.setY(y1);
 
-        world.createExplosion(location, 2, true);
+        Material material = location.getBlock().getType();
+        if (!lightningRods.contains(material))
+        {
+            double y2 = location.getY()+1;
+            location.setY(y2);
+            World world = e.getWorld();
+            world.createExplosion(location, 2, true);
+        }
     }
 
     public static class Global
@@ -413,6 +505,18 @@ public final class main extends JavaPlugin implements Listener
         public static boolean isNight;
         public static boolean isStorming = false;
     }
+
+    private final Set<Material> lightningRods = Set.of
+            (
+                    Material.LIGHTNING_ROD,
+                    Material.EXPOSED_LIGHTNING_ROD,
+                    Material.OXIDIZED_LIGHTNING_ROD,
+                    Material.WAXED_LIGHTNING_ROD,
+                    Material.WEATHERED_LIGHTNING_ROD,
+                    Material.WAXED_EXPOSED_LIGHTNING_ROD,
+                    Material.WAXED_OXIDIZED_LIGHTNING_ROD,
+                    Material.WAXED_WEATHERED_LIGHTNING_ROD
+            );
 
     private final Set<Material> lightBlocks = Set.of
             (
