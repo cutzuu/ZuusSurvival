@@ -20,7 +20,7 @@ If something on this list has an issue, please include the code beside it.
 - (b9) Take 3 or more hearts of damage will give you Slowness for 5 seconds.
 
 ## Worlds
-- (c1) Lightning strikes cause a tiny explosion.
+- (c1) Lightning strikes cause a tiny explosion, negated by lightning rods however.
 - (c2) When it rains, you have Weakness 2, meaning armed attacks are useless.
 - (c3) If under Y level 20, you get blindness if you do not have a item that gives off light in one of your hands.
 
