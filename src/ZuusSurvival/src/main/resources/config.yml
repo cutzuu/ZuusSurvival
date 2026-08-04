@@ -1,0 +1,30 @@
+#-----------------------------------------------#
+#                   ZuusSurvival
+#
+#                     Cutzuu
+#-----------------------------------------------#
+# https://github.com/cutzuu/
+
+#-----------------------------------------------#
+# TOGGLES
+#-----------------------------------------------#
+
+# Players cannot attack during rainfall.
+rainWeakness: true
+
+# Mandatory XP Level for various actions. Including the Level 1 obstacle.
+XPRequirements: true
+
+# Health and Hunger are linked together.
+hunger_health_link: true
+
+# Once at or below Y20, you get blinded unless you have a light item in your left hand.
+caveBlindness: true
+
+# Lightning Strikes cause small explosions. NOTE: Lightning Rods negate the explosion.
+lightningExplosions: true
+
+#-----------------------------------------------#
+# CONFIGS
+#-----------------------------------------------#
+

@@ -1,0 +1,4 @@
+name: ZuusSurvival
+version: '1.0.0'
+main: me.cutzuu.ZuusSurvival.main
+api-version: '26.2'
