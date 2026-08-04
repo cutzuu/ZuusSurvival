@@ -1,4 +1,4 @@
-# Source code for GhastsOPlenty.
+# Source code for ZuusSurival.
 
 Follow my copyright. All distributions must provide credit.
 
