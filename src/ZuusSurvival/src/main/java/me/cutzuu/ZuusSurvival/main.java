@@ -270,10 +270,10 @@ public final class main extends JavaPlugin implements Listener
             Entity entity = e.getEntity();
             if (entity instanceof Monster && !entity.fromMobSpawner())
             {
-                Component message = Component.text("§6Afterhour Kill§7: §e+20XP");
+                Component message = Component.text("§6Afterhour Kill§7: §e+10XP");
                 player.sendMessage(message);
                 player.playSound(e.getEntity().getLocation(), Sound.ENTITY_ZOMBIE_INFECT, 1.0F, 0.5F);
-                player.giveExp(20);
+                player.giveExp(10);
             }
 
         }
