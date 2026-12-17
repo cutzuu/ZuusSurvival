@@ -619,7 +619,14 @@ public final class main extends JavaPlugin implements Listener
                     Material.STRING,
                     Material.SNOW,
                     Material.LEAF_LITTER, //Not in 1.16 API
-                    Material.BUSH //Not in 1.16 API
+                    Material.BUSH, //Not in 1.16 API
+                    Material.TORCH,
+                    Material.SOUL_TORCH,
+                    Material.REDSTONE_TORCH,
+                    Material.REDSTONE,
+                    Material.REDSTONE_WIRE,
+                    Material.LANTERN,
+                    Material.SOUL_LANTERN
 
             );
 }
