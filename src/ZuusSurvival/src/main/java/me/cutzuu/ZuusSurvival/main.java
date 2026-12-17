@@ -556,7 +556,8 @@ public final class main extends JavaPlugin implements Listener
                     Material.MUTTON,
                     Material.TROPICAL_FISH,
                     Material.PUFFERFISH,
-                    Material.ROTTEN_FLESH
+                    Material.ROTTEN_FLESH,
+                    Material.SPIDER_EYE
             );
 
     private final Set<Material> newbieItems = Set.of
