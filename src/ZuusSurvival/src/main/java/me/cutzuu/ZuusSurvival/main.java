@@ -196,26 +196,26 @@ public final class main extends JavaPlugin implements Listener
                         // Player Health Check
                         for (Player p : Bukkit.getOnlinePlayers())
                         {
-                            if (p.getGameMode() == GameMode.CREATIVE || p.getGameMode() == GameMode.SPECTATOR) continue;
-                            if (p.isDead()) return;
-
-                            //feature - b3
-                            if (p.getHealth() <= 10)
+                            if (p.getGameMode() == GameMode.SURVIVAL && !p.isDead())
                             {
-                                List<PotionEffect> effects = List.of(new PotionEffect(PotionEffectType.SLOWNESS, 100, 0));
-                                p.addPotionEffects(effects);
-                            }
-                            //feature - b4
-                            if (p.getHealth() <= 6)
-                            {
-                                List<PotionEffect> effects = List.of(new PotionEffect(PotionEffectType.BLINDNESS, 100, 0));
-                                p.addPotionEffects(effects);
-                            }
-                            //feature - b5
-                            if (p.getHealth() <= 3)
-                            {
-                                List<PotionEffect> effects = List.of(new PotionEffect(PotionEffectType.MINING_FATIGUE, 100, 0));
-                                p.addPotionEffects(effects);
+                                //feature - b3
+                                if (p.getHealth() <= 10)
+                                {
+                                    List<PotionEffect> effects = List.of(new PotionEffect(PotionEffectType.SLOWNESS, 100, 0));
+                                    p.addPotionEffects(effects);
+                                }
+                                //feature - b4
+                                if (p.getHealth() <= 6)
+                                {
+                                    List<PotionEffect> effects = List.of(new PotionEffect(PotionEffectType.BLINDNESS, 100, 0));
+                                    p.addPotionEffects(effects);
+                                }
+                                //feature - b5
+                                if (p.getHealth() <= 3)
+                                {
+                                    List<PotionEffect> effects = List.of(new PotionEffect(PotionEffectType.MINING_FATIGUE, 100, 0));
+                                    p.addPotionEffects(effects);
+                                }
                             }
                         }
 
