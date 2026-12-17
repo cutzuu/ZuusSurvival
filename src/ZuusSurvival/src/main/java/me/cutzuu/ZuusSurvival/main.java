@@ -57,7 +57,7 @@ public final class main extends JavaPlugin implements Listener
                     {
                         // STORM CHECK
                         //feature - c2
-                        if (!world.isClearWeather())
+                        if (world.hasStorm() || world.isThundering())
                         {
                             for(Player p : Bukkit.getOnlinePlayers())
                             {
