@@ -566,6 +566,7 @@ public final class main extends JavaPlugin implements Listener
                     //Material.GRASS, //Not in 26.x API
                     Material.SHORT_GRASS, //Not in 1.16 API
                     Material.SHORT_DRY_GRASS, //Not in 1.16 API
+                    Material.TALL_DRY_GRASS,
                     Material.TALL_GRASS,
                     Material.FERN,
                     Material.LARGE_FERN,
@@ -589,6 +590,14 @@ public final class main extends JavaPlugin implements Listener
                     Material.RED_MUSHROOM,
                     Material.FIREFLY_BUSH,
                     Material.SHELF_MUSHROOM,
+                    Material.CACTUS_FLOWER,
+                    Material.VINE,
+                    Material.CAVE_VINES,
+                    Material.MANGROVE_PROPAGULE,
+                    Material.LILY_PAD,
+                    Material.LEAF_LITTER, //Not in 1.16 API
+                    Material.BUSH, //Not in 1.16 API
+
 
                     // Flowers
                     Material.DANDELION,
@@ -622,15 +631,30 @@ public final class main extends JavaPlugin implements Listener
                     Material.COBWEB,
                     Material.STRING,
                     Material.SNOW,
-                    Material.LEAF_LITTER, //Not in 1.16 API
-                    Material.BUSH, //Not in 1.16 API
-                    Material.TORCH,
-                    Material.SOUL_TORCH,
+                    Material.TRIPWIRE,
+                    Material.TRIPWIRE_HOOK,
                     Material.REDSTONE_TORCH,
                     Material.REDSTONE,
                     Material.REDSTONE_WIRE,
-                    Material.LANTERN,
-                    Material.SOUL_LANTERN
+                    Material.TORCH,
+                    Material.SOUL_TORCH,
+                    //Material.LANTERN, //Not instantly breakable. Player would never break lantern w/ hand.
+                    //Material.SOUL_LANTERN //Not instantly breakable. Player would never break lantern w/ hand.
+
+                    //Nether Items
+                    Material.NETHER_WART,
+                    Material.FIRE,
+                    Material.SOUL_FIRE,
+                    Material.WEEPING_VINES,
+                    Material.WEEPING_VINES_PLANT,
+                    Material.CRIMSON_ROOTS,
+                    Material.CRIMSON_FUNGUS,
+                    Material.WARPED_FUNGUS,
+                    Material.WARPED_ROOTS,
+                    Material.NETHER_SPROUTS,
+                    Material.TWISTING_VINES,
+                    Material.TWISTING_VINES_PLANT
+
 
             );
 }
