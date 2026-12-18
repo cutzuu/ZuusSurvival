@@ -585,6 +585,8 @@ public final class main extends JavaPlugin implements Listener
                     Material.MOSS_CARPET, //Not in 1.16 API
                     Material.HANGING_ROOTS, //Not in 1.16 API
                     Material.POWDER_SNOW, //Not in 1.16 API
+                    Material.BROWN_MUSHROOM,
+                    Material.RED_MUSHROOM,
 
                     // Flowers
                     Material.DANDELION,
