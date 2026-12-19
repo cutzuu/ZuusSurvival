@@ -204,10 +204,13 @@ public final class main extends JavaPlugin implements Listener
                             Material oHand = p.getInventory().getItemInOffHand().getType();
                             if (y < 20)
                             {
-                                if (!lightBlocks.contains(mHand) || !lightBlocks.contains(oHand))
+                                if (p.getGameMode() == GameMode.SURVIVAL && !p.isDead())
                                 {
-                                    List<PotionEffect> effects = List.of(new PotionEffect(PotionEffectType.BLINDNESS, 100, 1));
-                                    p.addPotionEffects(effects);
+                                    if (!lightBlocks.contains(mHand) || !lightBlocks.contains(oHand))
+                                    {
+                                        List<PotionEffect> effects = List.of(new PotionEffect(PotionEffectType.BLINDNESS, 100, 0));
+                                        p.addPotionEffects(effects);
+                                    }
                                 }
                             }
                         }
@@ -337,26 +340,26 @@ public final class main extends JavaPlugin implements Listener
     public void blockBreak (BlockBreakEvent e)
     {
         Player player = e.getPlayer();
-        if (player.getGameMode() == GameMode.CREATIVE || player.getGameMode() == GameMode.SPECTATOR) return;
-        if (player.isDead()) return;
-
-        ItemStack itemStack = player.getEquipment().getItemInMainHand();
-        if (itemStack.getType() == Material.AIR && !newbieItems.contains(e.getBlock().getType()))
+        if (player.getGameMode() == GameMode.SURVIVAL && !player.isDead())
         {
-            //feature - a2
-            int roll = ThreadLocalRandom.current().nextInt(1, 3);
-            if (roll == 2 && player.getLevel() > 1)
+            ItemStack itemStack = player.getEquipment().getItemInMainHand();
+            if (itemStack.getType() == Material.AIR && !newbieItems.contains(e.getBlock().getType()))
             {
-                player.damage(1);
+                //feature - a2
+                int roll = ThreadLocalRandom.current().nextInt(1, 3);
+                if (roll == 2 && player.getLevel() > 1)
+                {
+                    player.damage(1);
+                }
             }
-        }
 
-        //feature - e1
-        if (player.getLevel() < 1 && !newbieItems.contains(e.getBlock().getType()))
-        {
-            Component message = Component.text("§cYou must be §6Level 1 §cto break any block.");
-            player.sendMessage(message);
-            e.setCancelled(true);
+            //feature - e1
+            if (player.getLevel() < 1 && !newbieItems.contains(e.getBlock().getType()))
+            {
+                Component message = Component.text("§cYou must be §6Level 1 §cto break any block.");
+                player.sendMessage(message);
+                e.setCancelled(true);
+            }
         }
     }
 
@@ -373,14 +376,14 @@ public final class main extends JavaPlugin implements Listener
     {
         World.Environment environment = e.getPlayer().getWorld().getEnvironment();
         Player player = e.getPlayer();
-        if (player.getGameMode() == GameMode.CREATIVE || player.getGameMode() == GameMode.SPECTATOR) return;
-        if (player.isDead()) return;
-
-        if (environment == World.Environment.NORMAL && player.getLevel() < 30)
+        if (player.getGameMode() == GameMode.SURVIVAL && !player.isDead())
         {
-            Component message = Component.text("§cYou must be §6Level 30 §cto use portals in the Overworld.");
-            player.sendMessage(message);
-            e.setCancelled(true);
+            if (environment == World.Environment.NORMAL && player.getLevel() < 30)
+            {
+                Component message = Component.text("§cYou must be §6Level 30 §cto use portals in the Overworld.");
+                player.sendMessage(message);
+                e.setCancelled(true);
+            }
         }
     }
 
@@ -583,7 +586,6 @@ public final class main extends JavaPlugin implements Listener
                     Material.DARK_OAK_SAPLING,
                     Material.ACACIA_SAPLING,
                     Material.JUNGLE_SAPLING,
-                    Material.MOSS_BLOCK, //Not in 1.16 API
                     Material.MOSS_CARPET, //Not in 1.16 API
                     Material.HANGING_ROOTS, //Not in 1.16 API
                     Material.POWDER_SNOW, //Not in 1.16 API
@@ -594,10 +596,16 @@ public final class main extends JavaPlugin implements Listener
                     Material.CACTUS_FLOWER,
                     Material.VINE,
                     Material.CAVE_VINES,
+                    Material.CAVE_VINES_PLANT,
                     Material.MANGROVE_PROPAGULE,
                     Material.LILY_PAD,
                     Material.LEAF_LITTER, //Not in 1.16 API
                     Material.BUSH, //Not in 1.16 API
+                    Material.AZALEA,
+                    Material.FLOWERING_AZALEA,
+                    Material.SPORE_BLOSSOM,
+                    Material.MOSS_BLOCK,
+                    Material.GLOW_LICHEN,
 
 
                     // Flowers
@@ -627,6 +635,7 @@ public final class main extends JavaPlugin implements Listener
                     Material.CARROTS,
                     Material.POTATOES,
                     Material.BEETROOTS,
+                    Material.HAY_BLOCK,
 
                     // Misc Stuff
                     Material.COBWEB,
