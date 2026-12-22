@@ -225,18 +225,19 @@ public final class main extends JavaPlugin implements Listener
                             {
                                 List<PotionEffect> effects = List.of(new PotionEffect(PotionEffectType.SLOWNESS, 100, 0));
                                 p.addPotionEffects(effects);
-                            }
-                            //feature - b4
-                            if (p.getHealth() <= 6)
-                            {
-                                List<PotionEffect> effects = List.of(new PotionEffect(PotionEffectType.BLINDNESS, 100, 0));
-                                p.addPotionEffects(effects);
-                            }
-                            //feature - b5
-                            if (p.getHealth() <= 3)
-                            {
-                                List<PotionEffect> effects = List.of(new PotionEffect(PotionEffectType.MINING_FATIGUE, 100, 0));
-                                p.addPotionEffects(effects);
+                                //feature - b4
+                                if (p.getHealth() <= 6)
+                                {
+                                    List<PotionEffect> effects1 = List.of(new PotionEffect(PotionEffectType.BLINDNESS, 100, 0));
+                                    p.addPotionEffects(effects1);
+                                    //feature - b5
+                                    if (p.getHealth() <= 3)
+                                    {
+                                        List<PotionEffect> effects2 = List.of(new PotionEffect(PotionEffectType.MINING_FATIGUE, 100, 0));
+                                        p.addPotionEffects(effects2);
+                                    }
+                                }
+
                             }
                         }
                     }
@@ -306,7 +307,7 @@ public final class main extends JavaPlugin implements Listener
         if (e.getTarget() == null) return;
         Entity entity = e.getEntity();
         //feature - d1
-        if (entity instanceof Monster monster) monster.addPotionEffect(new PotionEffect(PotionEffectType.SPEED, 600, 1));
+        if (entity instanceof Skeleton skeleton) skeleton.addPotionEffect(new PotionEffect(PotionEffectType.SLOWNESS, 600, 0));
 
         //feature - d3
         if (entity.getType() == EntityType.ENDERMAN)
@@ -321,6 +322,12 @@ public final class main extends JavaPlugin implements Listener
                 player.addPotionEffects(effects);
             }
         }
+    }
+
+    @EventHandler
+    public void effectClearer(EntityDeathEvent e)
+    {
+        e.getEntity().clearActivePotionEffects();
     }
 
     @EventHandler
@@ -354,12 +361,13 @@ public final class main extends JavaPlugin implements Listener
             }
 
             //feature - e1
-            if (player.getLevel() < 1 && !newbieItems.contains(e.getBlock().getType()))
-            {
-                Component message = Component.text("§cYou must be §6Level 1 §cto break any block.");
-                player.sendMessage(message);
-                e.setCancelled(true);
-            }
+            //Deprecated. dec.22.2026
+//            if (player.getLevel() < 1 && !newbieItems.contains(e.getBlock().getType()))
+//            {
+//                Component message = Component.text("§cYou must be §6Level 1 §cto break any block.");
+//                player.sendMessage(message);
+//                e.setCancelled(true);
+//            }
         }
     }
 
