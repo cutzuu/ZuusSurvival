@@ -1,12 +1,11 @@
 # Features
 List of every feature provided.
 
-If something on this list has an issue, please include the code beside it.
+If something on this list has an issue, include the code beside it.
 
 ## Players
 - (a1) You cannot sleep at all.
-- (a2) Breaking anything with bare hands has a 50% chance to hurt you. Not including items allowed under Level 1.
-
+- (a2) Breaking most stuff with bare hands has a 50% chance to hurt you.
 
 ## Health & Consuming
 - (b1) Hunger and Health are tied together.
@@ -21,23 +20,22 @@ If something on this list has an issue, please include the code beside it.
 
 ## Worlds
 - (c1) Lightning strikes cause a tiny explosion, negated by lightning rods however.
-- (c2) When it rains, you have Weakness 2, meaning armed attacks are useless.
-- (c3) If under Y level 20, you get blindness if you do not have a item that gives off light in one of your hands.
+- (c2) When it rains, you have Weakness 2, meaning close-range attacks are useless.
+- (c3) If under Y-20, you get blindness if you do not have a item that gives off light in one of your hands.
 
 ## Mobs
-- (d1) Monsters will have Speed 1 when they go after someone.
+- (d1) Skeletons have slowness 1.
 - (d2) Getting spit on by llamas will give you Nausea for 20 seconds.
 - (d3) If an Enderman targets you, you get Blindness for 20 seconds.
 
 ## Leveling & XP
-- (e1) Must be at or above level 1 to break blocks unless they're plants, crops, etc.
-- (e2) Must be at or above level 30 to enter portals in the overworld.
-- (e3) Killing monsters at night will grant you 20 XP.
+- (e2) Must be at or above level 30 to enter portals in the overworld. (TBD)
+- (e3) Killing monsters at night will grant you 10 XP.
 - (e4) Killing monsters at any time while at or under 3 hearts will grant you 20 XP.
 - (e5) Leveling up every 5 levels will fill your hearts/food level.
 
 ## Misc
-- (f1) Mobs and Players killed by Monsters have a 33% chance to explode at night.
+- (f1) At night, mobs/players not killed by a player have a 33% chance to explode upon death.
 
 ## Fixes
 - (g1) Phantoms are immediately despawned.
