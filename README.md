@@ -21,4 +21,4 @@ The goal is making players afraid again and navigate the game in ways they norma
 ### Are certain features abled to be toggled off?
 > Yes, some are but not all. More may be added later on.
 
-[All rights reserved. Mike Bloc](https://github.com/mikebloc/.github/tree/main/documentation/legal.md)
+[All rights reserved. Cutzuu](https://github.com/cutzuu/.github/blob/main/documentation/license.md)
